@@ -1,0 +1,1 @@
+Capacidadaes en la vida de los logs
